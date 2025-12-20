@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        html, body {
+            max-height: 100%;   /* Ensure full height */
+            height: 100%;       /* Ensure full height */
+            margin: 0;          /* Remove default margin */
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;                /* Enable flex layout */
+            justify-content: center;      /* Center horizontally */
+            align-items: center;          /* Center vertically */
+            text-align: center;           /* Optional: center text inside elements */
+            flex-direction: column;       /* Optional: stack elements vertically */
+
+            background-color: #fff; /* background color */
+            background-image: radial-gradient(#00000070 1px, transparent 1px); /* dot color and size */
+            background-size: 20px 20px; /* spacing between dots */
+        }
+
+        svg {
+            height: auto;
+            width: 80vw;
+        }
+        
+        /*.pos {
+            stroke: red;
+            stroke-width: 0.5;
+        }*/
+    </style>
+</head>
+<body>
+<svg
+        width="900"
+        height="450"
+        viewBox="0 0 900 450"
+        xmlns="http://www.w3.org/2000/svg"
+    >
+
+        <!-- Court background -->
+        <rect
+            x="0"
+            y="0"
+            width="900"
+            height="450"
+            fill="#5AC4F659"
+        />
+
+        <!-- Outer boundary -->
+        <rect
+            x="5"
+            y="5"
+            width="890"
+            height="440"
+            fill="none"
+            stroke="#157EFB"
+            stroke-width="10"
+        />
+
+        <!-- Center line -->
+        <line
+            x1="450"
+            y1="0"
+            x2="450"
+            y2="445"
+            stroke="#FED030"
+            stroke-width="10"
+        />
+
+        <!-- Attack lines (3m from center) -->
+        <!-- Left side -->
+        <line
+            x1="300"
+            y1="10"
+            x2="300"
+            y2="440"
+            stroke="#53D769"
+            stroke-width="5"
+        />
+
+        <!-- Right side -->
+        <line
+            x1="600"
+            y1="10"
+            x2="600"
+            y2="440"
+            stroke="#53D769"
+            stroke-width="5"
+        />
+
+        <!-- Net (visual representation) -->
+        <rect
+            x="445"
+            y="0"
+            width="10"
+            height="450"
+            fill="#FDCF30"
+        />
+
+        <!-- Volleyball Positions -->
+        <g id="volleyball_positions_default">
+            <!-- Left side -->
+            <g id="court_side_left">
+                <rect
+                    x="10"
+                    y="10"
+                    width="435"
+                    height="430"
+                    fill="none"
+                />
+
+                <rect
+                    id="left_z2"
+                    class="front-row pos z2"
+                    x="10"
+                    y="10"
+                    width="290"
+                    height="143.33"
+                    fill="none"
+                />
+                <rect
+                    id="left_z3"
+                    class="front-row pos z3"
+                    x="10"
+                    y="153.33"
+                    width="290"
+                    height="143.33"
+                    fill="none"
+                />
+                <rect
+                    id="left_z4"
+                    class="front-row pos z4"
+                    x="10"
+                    y="296.66"
+                    width="290"
+                    height="143.33"
+                    fill="none"
+                />
+
+                <rect
+                    id="left_z1"
+                    class="back-row pos z1"
+                    x="300"
+                    y="10"
+                    width="145"
+                    height="143.33"
+                    fill="none"
+                />
+                <rect
+                    id="left_z6"
+                    class="back-row pos z6"
+                    x="300"
+                    y="153.33"
+                    width="145"
+                    height="143.33"
+                    fill="none"
+                />
+                <rect
+                    id="left_z5"
+                    class="back-row pos z5"
+                    x="300"
+                    y="296.66"
+                    width="145"
+                    height="143.33"
+                    fill="none"
+                />
+            </g>
+
+            <!-- Right side group -->
+            <g id="court_side_right">
+                <rect
+                    x="455"
+                    y="10"
+                    width="435"
+                    height="430"
+                    fill="none"
+                />
+
+                <rect
+                    id="right_z2"
+                    class="front-row pos z2"
+                    x="455"
+                    y="10"
+                    width="145"
+                    height="143.33"
+                    fill="none"
+                />
+                <rect
+                    id="right_z3"
+                    class="front-row pos z3"
+                    x="455"
+                    y="153.33"
+                    width="145"
+                    height="143.33"
+                    fill="none"
+                />
+                <rect
+                    id="right_z4"
+                    class="front-row pos z4"
+                    x="455"
+                    y="296.66"
+                    width="145"
+                    height="143.33"
+                    fill="none"
+                />
+
+                <rect
+                    id="right_z1"
+                    class="back-row pos z1"
+                    x="600"
+                    y="10"
+                    width="290"
+                    height="143.33"
+                    fill="none"
+                />
+                <rect
+                    id="right_z6"
+                    class="back-row pos z6"
+                    x="600"
+                    y="153.33"
+                    width="290"
+                    height="143.33"
+                    fill="none"
+                />
+                <rect
+                    id="right_z5"
+                    class="back-row pos z5"
+                    x="600"
+                    y="296.66"
+                    width="290"
+                    height="143.33"
+                    fill="none"
+                />
+            </g>
+        </g>
+    </svg>
+</body>
+</html>

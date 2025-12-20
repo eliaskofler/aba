@@ -1,0 +1,113 @@
+<style>
+    .teams {
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+    }
+
+    table {
+        border-collapse: collapse;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    th, td {
+        text-align: center;
+        font-size: 40px;
+    }
+
+    th {
+        background-color: #f2f2f2;
+    }
+    td {
+        border: 1px solid #ddd;
+    }
+
+    td input {
+        width: 50%;
+        margin: 0;
+        padding: 5px;
+        font-size: 30px;
+        height: 100%;
+    }
+
+    td select {
+        width: 100%;
+        height: 100%;
+        font-size: 30px;
+        background: none; border: none;
+    }
+    button {
+        font-size: 25px;
+        margin-top: 10px;
+        padding: 10px 20px;
+        cursor: pointer;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        transition: background-color 0.3s ease;
+    }
+</style>
+
+<div class="container">
+    <input type="text" id="match_name" placeholder="Match Name" style="font-size: 40px; margin: 10px; padding: 5px; border: 2px solid black; border-radius: 5px;">
+    <input type="submit" value="Create Match" onclick="submitTeams()" style="background: green; font-size: 30px; margin: 10px; padding: 10px 20px; cursor: pointer; border: none; border-radius: 8px; color: white;">
+
+    <div class="teams" style="display: flex; align-items: center;">
+        <div class="team_a" style="display: block;">
+            <input type="text" id="team_a_name" placeholder="Team A" style="font-size: 30px; margin: 10px; padding: 5px; border: 2px solid blue; border-radius: 5px;"><br>
+            <table style="border: 1px solid blue;">
+                <thead>
+                    <tr>
+                    <th>Jersey</th>
+                    <th>Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <td><input type="number" name="jersey_a_1" min="1" max="99"></td>
+                    <td>
+                        <select name="role_a_1">
+                            <option value="UK">Unknown</option>
+                            <option value="OH">Outside Hitter</option>
+                            <option value="MB">Middle Blocker</option>
+                            <option value="OP">Opposite</option>
+                            <option value="S">Setter</option>
+                            <option value="L">Libero</option>
+                        </select>
+                    </td>
+                    </tr>
+                </tbody>
+            </table>
+            <button onclick="addRowA()" style="background: blue;">Add Player</button>
+        </div>
+        
+        <div class="team_b">
+            <input type="text" id="team_b_name" placeholder="Team B" style="font-size: 30px; margin: 10px; padding: 5px; border: 2px solid red; border-radius: 5px;">
+            <table style="border: 1px solid red;">
+                <thead>
+                    <tr>
+                    <th>Jersey</th>
+                    <th>Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <td><input type="number" name="jersey_b_1" min="1" max="99"></td>
+                    <td>
+                        <select name="role_b_1">
+                            <option value="UK">Unknown</option>
+                            <option value="OH">Outside Hitter</option>
+                            <option value="MB">Middle Blocker</option>
+                            <option value="OP">Opposite</option>
+                            <option value="S">Setter</option>
+                            <option value="L">Libero</option>
+                        </select>
+                    </td>
+                    </tr>
+                </tbody>
+            </table>
+            <button onclick="addRowB()" style="background: red;">Add Player</button>
+        </div>
+    </div>
+</div>
