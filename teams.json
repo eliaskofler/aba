@@ -17,8 +17,28 @@
     {"id": 9, "name": "Sarah STRAUSS", "role": "OP"},
     {"id": 10, "name": "Katharina SOLERO", "role": "OH"},
     {"id": 5, "name": "Sophia GRANIG", "role": "OP"},
-    {"id": 2, "name": "Birgit SOCHER", "role": "MB"},
+    {"id": 2, "name": "Birgit SOCHER", "role": "MB"}
   ],
   "liberos": ["L1"],
   "max_substitutions": 6
+},
+{
+  "team_name": "VZO Herren 1",
+  "players": [
+    {"id": 13, "name": "Julian OBERWALDER", "role": "OH"},
+    {"id": 15, "name": "Simon KEUSCHNIG", "role": "L"},
+    {"id": 23, "name": "Daniel DÖRFLER", "role": "OH"},
+    {"id": 98, "name": "Stefan MEISSNITZER", "role": "L"},
+    {"id": 24, "name": "Lukas AMENITSCH", "role": "MB"},
+    {"id": 12, "name": "Max KLABUNDE", "role": "MB"},
+    {"id": 10, "name": "Felix UNTERWALCHER", "role": "OH"},
+    {"id": 20, "name": "Fabian WEBER", "role": "MB"},
+    {"id": 3, "name": "Stefan GRÜNWERTH", "role": "MB"},
+    {"id": 69, "name": "Florian BENDLINGER", "role": "OP"},
+    {"id": 19, "name": "Florian VAN DER HAVEN", "role": "MB"},
+    {"id": 33, "name": "Maximilian TRAMPITSCH", "role": "MB"},
+    {"id": 16, "name": "Lukas PIRKEBNER", "role": "MB"},
+    {"id": 19, "name": "Robin JAKOB", "role": "MB"},
+    {"id": }
+  ]
 }
