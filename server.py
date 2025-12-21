@@ -98,5 +98,22 @@ def setup_teams(session_id):
 
     return jsonify({"status": "ok"})
 
+@app.route("/api/lineup/setup/<session_id>", methods=["POST"])
+def setup_lineup(session_id):
+    lineup = request.json
+    path = f"sessions/{session_id}.json"
+
+    with open(path, "r") as f:
+        session_data = json.load(f)
+
+    session_data["lineup"] = lineup
+    session_data["state"] = "SETUP_03_FINISHED"
+
+    with open(path, "w") as f:
+        json.dump(session_data, f, indent=2)
+
+    return jsonify({"status": "ok"})
+
+
 if __name__ == "__main__":
     app.run(debug=True, host="0.0.0.0" , port=5000)
